@@ -30,6 +30,6 @@ If you enjoy Chordo, you can donate via GCash using the QR code in the app's Set
 
 ## Credits
 
-The core functionality was developed by reverse engineering another app. No open-source license is granted for this project.
+Inspired from other apps
 
 Made by Mr. Adi
